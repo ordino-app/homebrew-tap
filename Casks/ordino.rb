@@ -1,6 +1,6 @@
 cask "ordino" do
-  version "0.2.0-beta.5"
-  sha256 "ba3515ceb8e9d015c5516d145914eba09ee8cf3cdcbaa5def44f175478aeed0f"
+  version "0.2.0-beta.6"
+  sha256 "97b1b10bf28efb0cafb9087f96da7240ff2bd1aa9d5f9331cb064fd83af03aa8"
 
   url "https://ordino-app.github.io/ordino-updates/archives/ordino-#{version}.zip"
   name "ordino"
